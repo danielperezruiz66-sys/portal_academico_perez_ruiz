@@ -1,11 +1,123 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Portal Académico - SALTA</title>
+    <link rel="stylesheet" href="src/style.css">
 </head>
 <body>
-    
+    <header>
+        <h1 id="titulo-principal">Preparacion para el final</h1>
+        <nav>
+            <ul>
+                <li><a href="#institucion">Institución</a></li>
+                <li><a href="#plan">Plan</a></li>
+                <li><a href="#multimedia">Multimedia</a></li>
+                <li><a href="#registro">Registro</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="institucion">
+            <h2>Sobre la institución de SALTA</h2>
+            <h3>Modalidad de cursado</h3>
+                <ul>
+                    <li>Modalidad <strong>Presencial</strong></li>
+                    <li>Modalidad <strong>Semipresencial</strong></li>
+                    <li>Modalidad <strong>Virtual</strong></li>
+                </ul>
+                <p><strong>Lorem ipsum dolor sit amet, consectetur adipiscing elit</strong>. En nuestra sede académica ofrecemos distintas alternativas de cursado adaptadas a la disponibilidad de cada estudiante, <strong>siendo obligatorio cumplir con el porcentaje mínimo de asistencia exigido por cada cátedra</strong>. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, permitiendo optar por instancias de <em>acompañamiento virtual</em> o encuentros presenciales de consulta previa a las mesas de examen.</p>
+            <h3>Horarios y ubicacion</h3>
+            <p><strong>Sede Capital:</strong> Av. Bolivia 5150, Salta Capital.</p>
+            <p><strong>Atención administrativa:</strong> Lunes a viernes de 08:00 a 20:00 hs, con atención prioritaria durante las semanas de inscripción a exámenes finales.</p>
+            <p><em>Lorem ipsum dolor sit amet</em>, consulta previa en secretaría académica o mediante nuestros canales institucionales.</p>
+        </section>
+        <section id="plan">
+            <h2>Plan de Estudio</h2>
+            <table class="tabla-cronograma">
+                <caption>Cronograma orientativo de repasos y mesas en Salta</caption>
+                <thead>
+                    <tr>
+                        <th>Etapa/Instancias</th>
+                        <th>Turno y Modalidad</th>
+                        <th>Franja horaria</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Repaso general integrador</td>
+                        <td colspan="2">Mismo horario y aula para todas las comisiones</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">Inscripcion a mesa de final</td>
+                        <td>Turno mañana</td>
+                        <td>Aula 12 - Sede Salta</td>
+                    </tr>
+                    <tr>
+                        <td>Turno tarde</td>
+                        <td>Aula 204 - Sede Salta</td>
+                    </tr>
+                </tbody>
+            </table>
+            <br>
+            <h3>Pasos de inscripción</h3>
+            <ol reversed>
+                <li>Verificar correlatividades y estado académico</li>
+                <li>Preparar documentación o libreta</li>
+                <li>Cargar la inscripción en el sistema dentro del plazo</li>
+                <li>Confirmar comprobante y presentarse el día de la mesa</li>
+            </ol>
+        </section>
+        <section id="multimedia">
+            <h2>Ejemplares Visuales</h2>
+                <img src="src/images.jfif" alt="Logo" height="300" width="300" loading="lazy">
+                <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/YSvzMf487NM"
+                    title="Video de apoyo académico"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+            </section>
+            <section id="registro">
+                <h2>Registro e Inscripcion</h2>
+                <form method="post">
+                    <div>
+                        <label for="nombre">Nombre Completo</label>
+                        <input id="nombre" name="Nombre-compreto" type="text" required>
+                    </div>
+                    <div>
+                        <label for="dni">DNI</label>
+                        <input id="dni" name="dni" type="number" required>
+                    </div>
+                    <div>
+                        <label for="campo-correo">Correo electrónico</label>
+                        <input id="campo-correo" name="correo" type="email" required>
+                    </div>
+                    <div>
+                        <label for="campo-turno">Turno</label>
+                        <select id="campo-turno" name="turno">
+                            <option value="" disabled selected>Elegí una opción</option>
+                            <option value="opcion-1">Opción 1</option>
+                            <option value="opcion-2">Opción 2</option>
+                        </select>
+                    </div>
+                    <button type="submit">enviar</button>
+
+                </form>
+            </section>
+        <article>
+
+        </article>
+        <aside>
+
+        </aside>
+        
+    </main>
+    <footer>
+            
+    </footer>
 </body>
 </html>
